@@ -101,7 +101,7 @@
 
     <section class="sec" id="projects">
       <h2 class="h2">Projects</h2>
-      <p class="sub">Hover a card to bring it forward.</p>
+      <p class="sub fan-hint">Hover a card to bring it forward.</p>
       <div class="fan ${cfg.cards === 'grid' ? 'grid' : ''}">${projCards}</div>
     </section>
 

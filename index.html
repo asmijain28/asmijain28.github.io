@@ -38,6 +38,9 @@ canvas.gl{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-even
 .ac{color:var(--ac)}
 
 .nav{position:fixed!important;top:0;left:0;right:0;z-index:30!important;display:flex;justify-content:flex-end;align-items:center;padding:16px 28px}
+.nav{background:linear-gradient(var(--bg) 55%,transparent)}
+@media(hover:none),(max-width:860px){.fan-hint{display:none}}
+body.recruiter .fan-hint{display:none}
 .logo{font:800 1.05rem var(--hf);letter-spacing:-.02em}
 .logo span{color:var(--ac)}
 .nav-r{display:flex;gap:10px}
