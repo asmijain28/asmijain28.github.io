@@ -136,7 +136,6 @@
       <div class="links"><a href="${ME.github}" target="_blank" rel="noopener">${ico.gh} GitHub</a><a href="${ME.linkedin}" target="_blank" rel="noopener">${ico.in} LinkedIn</a><button type="button" data-copy>${ico.mail} ${ME.email}</button><a href="assets/Asmi_Jain_Resume.pdf" target="_blank" rel="noopener" data-resume hidden>${ico.arrow} Resume</a></div>
       <button class="btn term big" type="button" data-copy>${ico.mail} Email me</button>
       <div class="hintline">Click to copy my email.</div>
-      <footer>© ${new Date().getFullYear()} Asmi Jain</footer>
     </section>
 
     <div class="pal" id="pal" hidden><div class="pal-box" role="dialog" aria-label="Command palette">
