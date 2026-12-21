@@ -199,6 +199,7 @@
 
   function start3D(cfg, root) {
     if (typeof THREE === 'undefined') return null;
+    try { const t = document.createElement('canvas'); if (!(window.WebGLRenderingContext && (t.getContext('webgl') || t.getContext('experimental-webgl')))) return null; } catch (e) { return null; }
     const cv = document.createElement('canvas'); cv.className = 'gl'; root.prepend(cv);
     let renderer;
     const touch = matchMedia('(pointer: coarse)').matches || innerWidth < 760;

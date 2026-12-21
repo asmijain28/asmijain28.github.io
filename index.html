@@ -9,6 +9,11 @@
 <meta property="og:title" content="Asmi Jain — Software Engineer">
 <meta property="og:description" content="Cloud, data and full-stack engineer. Projects: CloudLedger, SummarIQ, BuyItNow, Job Application Tracker.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://asmijain28.github.io/">
+<meta property="og:image" content="https://asmijain28.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0a0f">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0f'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%238b3dff'/%3E%3Cellipse cx='32' cy='32' rx='26' ry='7' fill='none' stroke='%23c9a7ff' stroke-width='3' transform='rotate(-20 32 32)'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,7 +26,7 @@ html{scroll-behavior:smooth}
 body{background:var(--bg,#0a0a0f);color:var(--fg,#f4f2ee);font-family:var(--bf,Inter),system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.6;transition:background .4s}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-:focus-visible{outline:2px solid var(--ac,#fff);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:2px solid var(--ac2,#fff);outline-offset:3px}
 svg.i{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
 #site{position:relative;min-height:100vh}
@@ -65,6 +70,10 @@ canvas.gl{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-even
 .stack li:hover,.stack li:focus{transform:translateY(-3px);border-color:var(--ac)}
 .tip{position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);white-space:nowrap;font:600 .72rem Inter,sans-serif;background:#f4f2ee;color:#0a0a0f;padding:4px 8px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .15s}
 .stack li:hover .tip,.stack li:focus .tip{opacity:1}
+.stack li:focus-visible,.pc:focus-visible{outline:2px solid var(--ac2);outline-offset:3px}
+.stack li:first-child .tip{left:0;transform:none}
+.stack li:last-child .tip{left:auto;right:0;transform:none}
+@media(hover:none){.tip{display:none}}
 .cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
 .btn{padding:13px 24px;border-radius:12px;font-weight:600;font-size:.9rem;transition:.25s;display:inline-flex;align-items:center;gap:8px}
 .btn.pri{background:var(--ac);color:var(--on)}
@@ -92,14 +101,14 @@ canvas.gl{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-even
 .pc-art .tx{font:600 7px 'JetBrains Mono';fill:var(--mut);letter-spacing:.06em}
 .pc-art .tb{font:700 15px var(--hf);fill:var(--fg)}
 .pc-b{padding:20px 22px 22px}
-.pc-n{font:600 .72rem 'JetBrains Mono';color:var(--ac)}
+.pc-n{font:600 .72rem 'JetBrains Mono';color:var(--ac2)}
 .pc h3{font:700 1.35rem var(--hf);margin:4px 0 2px;letter-spacing:-.01em}
 .pc-t{color:var(--ac2);font-size:.8rem;margin-bottom:10px}
 .pc p{color:var(--mut);font-size:.85rem;line-height:1.55}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
 .tags span{font:500 .68rem 'JetBrains Mono';padding:3px 8px;border-radius:6px;background:color-mix(in srgb,var(--ac) 14%,transparent);color:var(--ac2)}
 .pc-l{display:flex;gap:16px;font-size:.84rem;font-weight:600}
-.pc-l a{display:flex;align-items:center;gap:5px;color:var(--ac)}
+.pc-l a{display:flex;align-items:center;gap:5px;color:var(--ac2)}
 .pc-l a:hover{text-decoration:underline}
 .fan.grid{height:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .fan.grid .pc{position:relative;left:auto;top:auto;width:auto;margin:0}
@@ -107,7 +116,7 @@ canvas.gl{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-even
 
 .tabs{display:flex;justify-content:center;gap:10px;margin:34px 0 24px;flex-wrap:wrap}
 .tab{font:500 .82rem 'JetBrains Mono',monospace;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:rgba(0,0,0,.4);transition:.25s}
-.tab.on{border-color:var(--ac);color:var(--ac);background:color-mix(in srgb,var(--ac) 14%,rgba(0,0,0,.5))}
+.tab.on{border-color:var(--ac);color:var(--ac2);background:color-mix(in srgb,var(--ac) 14%,rgba(0,0,0,.5))}
 .panel{max-width:860px;margin:0 auto;display:grid;gap:14px}
 .snap{border:1px solid var(--line);border-radius:18px;padding:24px 26px;background:rgba(10,10,14,.9)}
 .snap h3{font:700 1.15rem var(--hf)}
@@ -121,7 +130,7 @@ canvas.gl{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-even
 
 .xp{max-width:860px;margin:40px auto 0;display:grid;gap:16px}
 .xi{display:grid;grid-template-columns:150px 1fr;gap:24px;border:1px solid var(--line);border-radius:18px;padding:24px 26px;background:rgba(10,10,14,.9)}
-.xd{font:600 .76rem 'JetBrains Mono';color:var(--ac);padding-top:4px}
+.xd{font:600 .76rem 'JetBrains Mono';color:var(--ac2);padding-top:4px}
 .xc h3{font:700 1.15rem var(--hf)}
 .xc h3 span{color:var(--mut);font-weight:500}
 .xc ul{margin:10px 0 0 18px;color:var(--mut);font-size:.9rem}
@@ -190,7 +199,7 @@ body.recruiter .rv{opacity:1;transform:none;transition:none}
 </head>
 <body>
 
-<div id="site"><noscript><p style="padding:40px;font-family:sans-serif">Asmi Jain, Software Engineer. Email: asmijain2822@gmail.com</p></noscript></div>
+<main id="site"><noscript><p style="padding:40px;font-family:sans-serif">Asmi Jain, Software Engineer. Email: asmijain2822@gmail.com</p></noscript></main>
 
 <script src="main.js"></script>
 <script>
