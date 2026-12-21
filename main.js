@@ -89,7 +89,7 @@
 
     <section class="hero ${center ? 'c' : ''} ${cfg.hero === 'right' ? 'r' : ''}" id="home">
       <div class="hero-in">
-                <h1>Hi, I'm <span class="ac">${ME.first}</span><br><span class="role">${ME.role}</span></h1>
+                <h1>Hi, I'm <span class="ac">${ME.first}</span><br><span class="role">${ME.role}<i class="caret" aria-hidden="true">_</i></span></h1>
         <div class="me">
           <div class="av"><img src="assets/asmi.jpg" alt="Portrait of Asmi Jain"><span class="badge">8.11 CGPA</span></div>
           <div><div class="nm">${ME.first} ${ME.last}</div><div class="uni">${ME.uni}</div></div>
