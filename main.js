@@ -127,7 +127,7 @@
       <h2 class="h2">Research</h2>
       <div class="rs">
         <div class="rc"><b>95%</b><span>accuracy · UCI Parkinson's Voice Dataset</span><h3>Early Detection of Parkinson's Disease using Voice Analysis</h3><p>KNN, SVM, Decision Tree and Random Forest on 195 voice samples with 22 biomedical features, reaching an F1 score of 0.97.</p></div>
-        <div class="rc"><b>99.3%</b><span>accuracy · PlantVillage</span><h3>Apple Leaf Disease Classification using Transfer Learning</h3><p>MobileNetV2 with CLAHE preprocessing, beating a custom CNN baseline.</p></div>
+        <div class="rc"><b>99.3%</b><span>accuracy · PlantVillage Dataset</span><h3>Apple Leaf Disease Classification using Transfer Learning</h3><p>MobileNetV2 with CLAHE preprocessing, beating a custom CNN baseline.</p></div>
       </div>
     </section>
 
