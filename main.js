@@ -7,7 +7,7 @@
   const ME = {
     first: 'Asmi', last: 'Jain',
     role: 'Software Engineer',
-    uni: 'B.Tech CSE · Manipal University Jaipur',
+    uni: "B.Tech CSE '27 · Manipal University Jaipur",
     email: 'asmijain2822@gmail.com',
     github: 'https://github.com/asmijain28',
     linkedin: 'https://www.linkedin.com/in/asmi-jain-6045372b2/',
